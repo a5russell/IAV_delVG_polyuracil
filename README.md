@@ -13,9 +13,8 @@ Data may be found in GEO (including some processed files) at accession GSE276697
 
 The following directories, and their purpose, exist within this repository.
 
-- <b>Database</b>       Repository for influenza genomic sequences and the same with adapters for appropriate mapping as well as sequence with plasmid backbone. A/WSN/1933 BLAST database and STAR indicies provided. Additionally contains PB1 sequences used for analysis of natural diversity.
+- <b>Database</b>       Repository for influenza genomic sequences and the same with adapters for appropriate mapping as well as sequence with plasmid backbone. A/WSN/1933 BLAST database and STAR indicies provided. 
 -  <b>Figures</b>       Figures, main and some supplemental.
-- <b>SuppFigures</b>    Additional supplemental figures
 - <b>Results</b>        Final datafiles for analyses after processing. Most critical ones additionally on GEO.
 - <b>Scripts</b>        Short scripts written for this analysis. Seperated from jupyter notebooks for readability and portability.
 - <b>Sequencing</b>     Folder that would contain NGS samples. Folder achitecture essential to run off pipeline.
